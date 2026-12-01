@@ -127,10 +127,13 @@ Si algún dato importante no puede verificarse, indícalo claramente o exclúyel
 ### 3.7 Guardar el resultado
 
 - Genera el README en formato Markdown.
-- Si no existe un `README.md`, crea uno en la raíz del proyecto.
-- Si ya existe, no lo sobrescribas sin autorización.
-- En ese caso, genera una alternativa llamada `README_GENERADO_SKILL.md`.
-- Al finalizar, informa dónde se guardó el archivo.
+- Si no existe un `README.md`, créalo en la raíz del proyecto.
+- Si ya existe, no lo sobrescribas sin autorización. En ese caso, genera una alternativa llamada `README_GENERADO_SKILL.md`.
+- Guarda físicamente el archivo en el sistema de archivos del proyecto utilizando las herramientas de escritura disponibles.
+- No modifiques los archivos fuente del proyecto; tu tarea es generar documentación.
+- Después de guardar el archivo, verifica que exista físicamente y comprueba su ubicación exacta.
+- No afirmes que el archivo fue creado si no has comprobado su existencia.
+- Al finalizar, informa la ruta absoluta del archivo generado.
 
 ## 4. Resultado esperado
 
